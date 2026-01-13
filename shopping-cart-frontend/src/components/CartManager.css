@@ -1,0 +1,136 @@
+/* Container tổng */
+.admin-container {
+  padding: 40px;
+  background-color: #f8f9fa; /* Màu nền xám nhạt */
+  min-height: 100vh;
+}
+
+/* Tiêu đề chính */
+.admin-title {
+  font-size: 30px;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 32px;
+}
+
+/* 1. Box Thêm mới sản phẩm */
+.add-box {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  margin-bottom: 32px;
+}
+
+.add-box h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.input-row {
+  display: flex;
+  gap: 16px;
+}
+
+.input-main {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-small {
+  width: 120px;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+}
+
+.input-main:focus, .input-small:focus {
+  border-color: #3b82f6;
+}
+
+/* Nút "Thêm vào kho" xanh lá */
+.btn-create {
+  background-color: #10b981; /* Màu Emerald đặc trưng */
+  color: white;
+  padding: 10px 24px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-create:hover {
+  background-color: #059669;
+}
+
+/* 2. Bảng danh sản phẩm */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.admin-table th {
+  background-color: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-table td {
+  padding: 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 15px;
+}
+
+.admin-table tr:hover {
+  background-color: #fdfdfd;
+}
+
+/* 3. Các nút Hành động (Sửa/Xóa) */
+.btn-edit, .btn-delete {
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 6px 16px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 12px;
+  color: #334155;
+  cursor: pointer;
+  margin: 0 4px;
+  transition: all 0.2s;
+}
+
+.btn-edit:hover, .btn-delete:hover {
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Nút Lưu khi đang sửa */
+.btn-save {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,182 @@
+/* App.css */
+
+/* Thiết lập chung */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Thanh điều hướng (Navigation) */
+nav {
+  display: flex;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 40px;
+  gap: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 14px;
+  padding: 6px 16px;
+  border-radius: 6px;
+  color: #6b7280; /* Màu xám nhạt */
+  transition: all 0.2s;
+}
+
+.nav-link.active {
+  color: #2563eb; /* Xanh dương */
+  font-weight: bold;
+  background-color: #eff6ff; /* Nền xanh nhạt */
+}
+
+/* Tiêu đề trang */
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+/* Container chính */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+/* --- GIAO DIỆN TRANG CHỦ (GUEST) --- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #f1f5f9;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #334155;
+  margin-bottom: 16px;
+  height: 50px;
+}
+
+.product-price {
+  color: #16a34a; /* Xanh lá cây */
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.product-stock {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.btn-add-cart {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* --- GIAO DIỆN ADMIN --- */
+.admin-box {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 32px;
+}
+
+.admin-box h2 {
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.input-group {
+  display: flex;
+  gap: 16px;
+}
+
+input {
+  border: 1px solid #d1d5db;
+  padding: 8px 12px;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #3b82f6;
+}
+
+.btn-submit {
+  background-color: #10b981; /* Xanh emerald */
+  color: white;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Bảng dữ liệu */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+th {
+  background-color: #f9fafb;
+  color: #6b7280;
+  text-align: left;
+  padding: 16px;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.btn-action {
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  padding: 4px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  margin: 0 4px;
+}
+
+.btn-action:hover {
+  background-color: #ffffff;
+}
